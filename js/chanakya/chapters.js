@@ -8,7 +8,7 @@ window.CHANAKYA_CHAPTERS = {
     { id: 1,  title: 'Where to Live, Whom to Trust',      verses: 17, status: 'live' },
     { id: 2,  title: 'The Measure of People',             verses: 20, status: 'live' },
     { id: 3,  title: 'Fate, Effort, and the Wise',        verses: 21, status: 'live' },
-    { id: 4,  title: 'Wealth, Fortune, and Loss',         verses: 19, status: 'soon' },
+    { id: 4,  title: 'Wealth, Fortune, and Loss',         verses: 19, status: 'live' },
     { id: 5,  title: 'The Company You Keep',              verses: 23, status: 'soon' },
     { id: 6,  title: 'Knowledge and the Fool',            verses: 22, status: 'soon' },
     { id: 7,  title: 'Contentment and Desire',            verses: 21, status: 'soon' },
