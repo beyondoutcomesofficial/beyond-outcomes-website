@@ -6,7 +6,7 @@ window.CHANAKYA_CHAPTERS = {
   totalVerses: 300,
   chapters: [
     { id: 1,  title: 'Where to Live, Whom to Trust',      verses: 17, status: 'live' },
-    { id: 2,  title: 'The Measure of People',             verses: 20, status: 'soon' },
+    { id: 2,  title: 'The Measure of People',             verses: 20, status: 'live' },
     { id: 3,  title: 'Fate, Effort, and the Wise',        verses: 21, status: 'soon' },
     { id: 4,  title: 'Wealth, Fortune, and Loss',         verses: 19, status: 'soon' },
     { id: 5,  title: 'The Company You Keep',              verses: 23, status: 'soon' },
