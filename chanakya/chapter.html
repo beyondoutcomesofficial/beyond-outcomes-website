@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">Chanakya Niti | Beyond Outcomes</title>
+  <meta name="description" id="pageDesc" content="A chapter of the Chanakya Niti — Sanskrit, transliteration, translation, and honest commentary.">
+  <link id="canonical" rel="canonical" href="https://www.beyondoutcomes.in/chanakya/chapter.html">
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Beyond Outcomes">
+  <meta id="ogTitle" property="og:title" content="Chanakya Niti — Beyond Outcomes">
+  <meta id="ogDesc" property="og:description" content="The real Chanakya — practical strategy for living, Sanskrit with honest commentary.">
+  <meta property="og:image" content="https://www.beyondoutcomes.in/images/og/chanakya-niti.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chanakya Niti — Beyond Outcomes">
+  <meta id="ogUrl" property="og:url" content="https://www.beyondoutcomes.in/chanakya/chapter.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta id="twTitle" name="twitter:title" content="Chanakya Niti — Beyond Outcomes">
+  <meta id="twDesc" name="twitter:description" content="The real Chanakya — practical strategy for living, Sanskrit with honest commentary.">
+  <meta name="twitter:image" content="https://www.beyondoutcomes.in/images/og/chanakya-niti.png">
+  <link rel="stylesheet" href="../css/beyond-outcomes.css">
+  <link rel="stylesheet" href="../css/upanishads.css">
+  <link rel="stylesheet" href="../css/chanakya.css">
+  <script src="../js/schema.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    .hymn-wrap { max-width: min(920px, 92vw); margin: 0 auto; padding-bottom: 1rem; }
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-70BM48WVYR"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-70BM48WVYR');</script>
+</head>
+<body class="bo-body ck-body">
+
+<div class="bo-backdrop ck-backdrop"><div class="ck-seal">ॐ</div></div>
+
+<div class="up-wide up-nav" style="max-width:min(920px,92vw);margin:0 auto;padding-top:1.3rem;">
+  <a href="../index.html">← Beyond Outcomes</a>
+  <span class="up-nav-sep">/</span>
+  <a href="index.html">Chanakya Niti</a>
+</div>
+
+<div id="mainContent"></div>
+
+<div style="max-width:min(920px,92vw);margin:0 auto;padding:0 0 1.5rem;"><div class="bo-newsletter"></div></div>
+<script src="../js/newsletter.js"></script>
+
+<div class="up-footer">
+  <div class="up-footer-brand">Beyond Outcomes</div>
+  <div class="up-footer-sub">Timeless Wisdom for Modern Life</div>
+  <div class="up-footer-links">
+    <a href="../index.html">Home</a>
+    <a href="index.html">Chanakya Niti</a>
+    <a href="../gita/index.html">The Gita</a>
+  </div>
+  <div class="up-footer-copy">© 2026 Beyond Outcomes · beyondoutcomes.in</div>
+</div>
+
+<script src="../js/chanakya/chapters.js"></script>
+<script>
+  const params = new URLSearchParams(location.search);
+  const c = parseInt(params.get('c')) || 1;
+  const idx = window.CHANAKYA_CHAPTERS;
+  const meta = idx.chapters.find(x => x.id === c);
+
+  const script = document.createElement('script');
+  script.src = `../js/chanakya/chapter-${String(c).padStart(2, '0')}.js`;
+  script.onload = render;
+  script.onerror = renderComingSoon;
+  document.head.appendChild(script);
+
+  function renderComingSoon() {
+    document.getElementById('pageTitle').textContent = `Chanakya Niti · Chapter ${c} — Coming Soon | Beyond Outcomes`;
+    document.getElementById('mainContent').innerHTML = `
+      <div class="up-hero up-wide" style="padding-top:2.6rem;text-align:center;">
+        <div class="up-hero-label">Chanakya Niti · Chapter ${c}</div>
+        <h1 class="up-hero-title">${meta ? meta.title : 'This Chapter'}</h1>
+        <p class="up-hero-intro" style="margin-top:1.2rem;">This chapter is being prepared — Sanskrit, transliteration, translation, and honest commentary, verse by verse. The Niti unfolds one chapter at a time.</p>
+        <div class="up-verse-nav" style="max-width:420px;margin:2rem auto 0;"><a href="index.html">← All Chapters</a></div>
+      </div>`;
+  }
+
+  function render() {
+    const data = window[`CHANAKYA_CHAPTER_${String(c).padStart(2, '0')}`];
+    if (!data || !data.verses) { renderComingSoon(); return; }
+
+    const title = data.title || (meta && meta.title) || `Chapter ${c}`;
+    document.getElementById('pageTitle').textContent = `Chanakya Niti ${c} — ${title} | Beyond Outcomes`;
+    const desc = `Chanakya Niti, Chapter ${c}: ${title} — Sanskrit, transliteration, translation, and honest commentary on the real Chanakya.`;
+    document.getElementById('pageDesc').setAttribute('content', desc);
+    const url = `https://www.beyondoutcomes.in/chanakya/chapter.html?c=${c}`;
+    document.getElementById('canonical').setAttribute('href', url);
+    const ogT = `Chanakya Niti ${c} — ${title} | Beyond Outcomes`;
+    ['ogTitle','twTitle'].forEach(id => document.getElementById(id).setAttribute('content', ogT));
+    ['ogDesc','twDesc'].forEach(id => document.getElementById(id).setAttribute('content', desc));
+    document.getElementById('ogUrl').setAttribute('content', url);
+
+    if (window.injectBreadcrumbs) {
+      injectBreadcrumbs([
+        { name: 'Beyond Outcomes', url: 'https://www.beyondoutcomes.in/' },
+        { name: 'Chanakya Niti', url: 'https://www.beyondoutcomes.in/chanakya/' },
+        { name: `Chapter ${c}: ${title}`, url }
+      ]);
+      injectArticle({ headline: `Chanakya Niti, Chapter ${c}: ${title}`, description: desc, url, image: 'https://www.beyondoutcomes.in/images/og/chanakya-niti.png' });
+    }
+
+    const ids = Object.keys(data.verses).map(Number).sort((a, b) => a - b);
+    const versesHTML = ids.map(v => {
+      const x = data.verses[v];
+      const wordsHTML = x.words ? `
+        <div class="ck-words">
+          ${x.words.map(w => `<div class="up-word-chip"><div class="up-word-sanskrit">${w.word}</div><div class="up-word-meaning">${w.meaning}</div></div>`).join('')}
+        </div>` : '';
+      const commHTML = x.commentary ? `<div class="ck-commentary">${x.commentary.split('\n\n').map(p => `<p>${p}</p>`).join('')}</div>` : '';
+      return `
+        <div class="ck-verse-block">
+          <div class="ck-verse-head"><span class="ck-verse-num">${c}.${v}</span><span class="ck-verse-name">${x.name || ''}</span></div>
+          <div class="bo-card-manuscript up-manuscript" style="padding:1.6rem 2rem;">
+            <div class="ck-devanagari">${x.devanagari}</div>
+            <div class="ck-translit">${x.transliteration}</div>
+            <div class="ck-translation">${x.translation}</div>
+            ${wordsHTML}
+            ${commHTML}
+          </div>
+        </div>`;
+    }).join('');
+
+    const prev = c > 1 ? `<a href="chapter.html?c=${c - 1}">← Chapter ${c - 1}</a>` : '';
+    const next = c < idx.chapters.length ? `<a href="chapter.html?c=${c + 1}">Chapter ${c + 1} →</a>` : '';
+
+    document.getElementById('mainContent').innerHTML = `
+      <div class="up-hero up-wide" style="padding-top:2.6rem;">
+        <div class="up-hero-label">Chanakya Niti · Chapter ${c}</div>
+        <h1 class="up-hero-title">${title}</h1>
+        <div class="up-hero-sanskrit">${idx.sanskrit} · अध्यायः ${c}</div>
+        <div class="up-divider"><div class="up-divider-line"></div><div class="up-divider-dot"></div><div class="up-divider-line"></div></div>
+        <p class="up-hero-intro">${ids.length} verses · practical wisdom, translated faithfully and read with open eyes.</p>
+      </div>
+      <div class="hymn-wrap">
+        ${versesHTML}
+        <div class="up-verse-nav" style="margin-top:2rem;">${prev}${next}</div>
+        <div class="up-verse-nav" style="margin-top:10px;"><a href="index.html">← All Chapters</a></div>
+      </div>`;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chanakya Niti — Strategy & Practical Wisdom, Honestly Read | Beyond Outcomes</title>
+  <meta name="description" content="The real Chanakya Niti — 15 chapters of ancient strategy for living, in Sanskrit with faithful translation and honest commentary. Not the sanitized quote-cards.">
+  <link rel="canonical" href="https://www.beyondoutcomes.in/chanakya/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Beyond Outcomes">
+  <meta property="og:url" content="https://www.beyondoutcomes.in/chanakya/">
+  <meta property="og:title" content="Chanakya Niti — Strategy & Practical Wisdom, Honestly Read | Beyond Outcomes">
+  <meta property="og:description" content="The real Chanakya — ancient strategy for living, in Sanskrit with honest commentary. Not the sanitized quote-cards.">
+  <meta property="og:image" content="https://www.beyondoutcomes.in/images/og/chanakya-niti.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chanakya Niti — Beyond Outcomes">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chanakya Niti — Strategy & Practical Wisdom, Honestly Read">
+  <meta name="twitter:description" content="The real Chanakya — ancient strategy for living, in Sanskrit with honest commentary.">
+  <meta name="twitter:image" content="https://www.beyondoutcomes.in/images/og/chanakya-niti.png">
+  <link rel="stylesheet" href="../css/beyond-outcomes.css">
+  <link rel="stylesheet" href="../css/upanishads.css">
+  <link rel="stylesheet" href="../css/chanakya.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    .ck-wrap { max-width: min(960px, 92vw); margin: 0 auto; padding-bottom: 2rem; }
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-70BM48WVYR"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-70BM48WVYR');</script>
+</head>
+<body class="bo-body ck-body">
+
+<div class="bo-backdrop ck-backdrop"><div class="ck-seal">ॐ</div></div>
+
+<div class="up-wide up-nav" style="max-width:min(960px,92vw);margin:0 auto;padding-top:1.3rem;">
+  <a href="../index.html">← Beyond Outcomes</a>
+  <span class="up-nav-sep">/</span>
+  <span style="color:rgba(236,227,207,0.7);">Chanakya Niti</span>
+</div>
+
+<div class="up-hero up-wide" style="padding-top:2.6rem;text-align:center;max-width:780px;margin:0 auto;">
+  <div class="up-hero-label">The Practical Path</div>
+  <h1 class="up-hero-title" style="font-size:clamp(2.2rem,6vw,3.1rem);">Chanakya Niti</h1>
+  <div class="up-hero-sanskrit">चाणक्यनीति · The Art of Living Well</div>
+  <div class="up-divider" style="margin:1.3rem auto;"><div class="up-divider-line"></div><div class="up-divider-dot"></div><div class="up-divider-line"></div></div>
+  <p class="up-hero-intro" style="font-size:1.18rem;">The Gita, the Upanishads and the Vedas ask <i>who you are.</i> Chanakya asks <i>how to act</i> in a world that doesn't wait for your enlightenment — 300 blunt, brilliant verses on power, money, people, and survival.</p>
+</div>
+
+<div class="ck-wrap">
+
+  <div class="up-panel" style="margin:1.4rem 0 2rem;">
+    <div class="up-panel-label">About this reading</div>
+    <div style="font-family:var(--bo-font-body);font-style:italic;font-size:1.06rem;line-height:1.9;color:rgba(236,227,207,0.9);">
+      Chanakya — Kauṭilya, the strategist who is said to have toppled a dynasty and raised the Mauryan empire — was a master of statecraft, and also a man of his age. His <i>Niti</i> is sharp, practical, and sometimes genuinely ruthless; it is also, in places, patriarchal and caste-bound. We give you <b style="color:#e6cd8a;">the real Chanakya</b>, not the sanitized quote-cards: every verse translated faithfully, the enduring strategy drawn out, and the dated prejudice named honestly rather than quietly deleted. Reading an old and powerful book well means being able to admire and to refuse in the same breath.
+    </div>
+  </div>
+
+  <div class="up-section-label" style="text-align:center;margin-bottom:1.1rem;">The Fifteen Chapters</div>
+  <div class="ck-grid" id="chapterGrid"></div>
+
+  <div style="max-width:620px;margin:2.4rem auto 0;"><div class="bo-newsletter"></div></div>
+
+</div>
+
+<div class="up-footer">
+  <div class="up-footer-brand">Beyond Outcomes</div>
+  <div class="up-footer-sub">Timeless Wisdom for Modern Life</div>
+  <div class="up-footer-links">
+    <a href="../index.html">Home</a>
+    <a href="../gita/index.html">The Gita</a>
+    <a href="../upanishads/">The Upanishads</a>
+    <a href="../vedas/">The Vedas</a>
+  </div>
+  <div class="up-footer-copy">© 2026 Beyond Outcomes · beyondoutcomes.in</div>
+</div>
+
+<script src="../js/chanakya/chapters.js"></script>
+<script src="../js/newsletter.js"></script>
+<script>
+  const idx = window.CHANAKYA_CHAPTERS;
+  document.getElementById('chapterGrid').innerHTML = idx.chapters.map(ch => {
+    const live = ch.status === 'live';
+    const inner = `
+      <div class="ck-ch-num">Chapter ${ch.id}</div>
+      <div class="ck-ch-title">${ch.title}</div>
+      <div class="ck-ch-meta">${ch.verses} verses</div>
+      <div class="ck-ch-status ${live ? 'live' : 'soon'}">${live ? 'Read →' : 'Coming soon'}</div>`;
+    return live
+      ? `<a class="ck-ch-card live" href="chapter.html?c=${ch.id}">${inner}</a>`
+      : `<div class="ck-ch-card soon">${inner}</div>`;
+  }).join('');
+</script>
+</body>
+</html>
