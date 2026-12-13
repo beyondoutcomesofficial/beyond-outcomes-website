@@ -110,3 +110,16 @@ body.bo-body.ck-body {
 .ck-words { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1.1rem; }
 
 @media (max-width: 640px) { .ck-grid { grid-template-columns: 1fr; } }
+
+/* ---------- footer + newsletter: brighten & add glow on the deep-green backdrop ---------- */
+.ck-body .up-footer { border-top-color: rgba(201,162,74,0.22); }
+.ck-body .up-footer-brand { color: #f1dca0; text-shadow: 0 0 24px rgba(201,162,74,0.42); }
+.ck-body .up-footer-sub { color: rgba(240,230,208,0.85); }
+.ck-body .up-footer-links a { color: #e4ca80; }
+.ck-body .up-footer-links a:hover { color: #fff6e2; text-shadow: 0 0 14px rgba(228,202,128,0.7); }
+.ck-body .up-footer-copy { color: rgba(226,200,132,0.62); }
+
+/* newsletter renders in dark mode on ck-body (see newsletter.js isDark); add warm glow */
+.ck-body .bo-nl-label { color: #dcbd7c; text-shadow: 0 0 16px rgba(201,162,74,0.5); }
+.ck-body .bo-nl .bo-nl-title { color: #fbeecb; text-shadow: 0 0 28px rgba(201,162,74,0.5); }
+.ck-body .bo-nl .bo-nl-sub { color: rgba(245,236,216,0.92); }

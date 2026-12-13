@@ -39,7 +39,7 @@
 
   function isDark() {
     var c = document.body.className || '';
-    return /\bvd-body\b|\bup-body\b|\bdark\b/.test(c);
+    return /\bvd-body\b|\bup-body\b|\bck-body\b|\bdark\b/.test(c);
   }
 
   function render(host) {
