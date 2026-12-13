@@ -87,7 +87,7 @@
       <div class="ck-ch-meta">${ch.verses} verses</div>
       <div class="ck-ch-status ${live ? 'live' : 'soon'}">${live ? 'Read →' : 'Coming soon'}</div>`;
     return live
-      ? `<a class="ck-ch-card live" href="chapter.html?c=${ch.id}">${inner}</a>`
+      ? `<a class="ck-ch-card live" href="/chanakya/chapter.html?c=${ch.id}">${inner}</a>`
       : `<div class="ck-ch-card soon">${inner}</div>`;
   }).join('');
 </script>
