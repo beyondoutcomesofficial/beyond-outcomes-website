@@ -258,7 +258,7 @@
                       : 'Coming Soon';
     const card = document.createElement(clickable ? 'a' : 'div');
     card.className = 'up-text-card ' + (clickable ? 'live' : 'soon');
-    if (clickable) card.href = 'text.html?u=' + t.id;
+    if (clickable) card.href = '/upanishads/text.html?u=' + t.id;
     const epCount = t.episodes.length;
     card.innerHTML = `
       <div class="up-text-top">

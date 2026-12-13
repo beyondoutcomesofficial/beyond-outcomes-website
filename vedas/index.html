@@ -101,8 +101,8 @@
   <div class="up-panel" style="text-align:center;">
     <div class="up-panel-label">Know the Territory</div>
     <div class="up-journey-steps" style="gap: 14px;">
-      <a class="up-step here" href="map.html" style="text-decoration:none;">🗺 The Map of the Vedas — all four, all layers</a>
-      <a class="up-step here" href="rigveda.html" style="text-decoration:none;">📜 The Complete Rig Veda Index — all 1,028 hymns</a>
+      <a class="up-step here" href="/vedas/map.html" style="text-decoration:none;">🗺 The Map of the Vedas — all four, all layers</a>
+      <a class="up-step here" href="/vedas/rigveda.html" style="text-decoration:none;">📜 The Complete Rig Veda Index — all 1,028 hymns</a>
     </div>
     <p class="up-journey-note">See the whole ocean before diving — every hymn locatable, the gems marked in gold.</p>
   </div>
@@ -132,7 +132,7 @@
     const live = g.status === 'live';
     const card = document.createElement(live ? 'a' : 'div');
     card.className = 'up-text-card ' + (live ? 'live' : 'soon');
-    if (live) card.href = 'gem.html?g=' + g.id;
+    if (live) card.href = '/vedas/gem.html?g=' + g.id;
     card.innerHTML = `
       <div class="up-text-top">
         <span class="up-text-season">${g.ref}</span>
