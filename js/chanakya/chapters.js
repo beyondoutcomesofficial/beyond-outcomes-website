@@ -12,7 +12,7 @@ window.CHANAKYA_CHAPTERS = {
     { id: 5,  title: 'The Company You Keep',              verses: 23, status: 'live' },
     { id: 6,  title: 'Knowledge and the Fool',            verses: 22, status: 'live' },
     { id: 7,  title: 'Contentment and Desire',            verses: 21, status: 'live' },
-    { id: 8,  title: 'The Low and the Noble',             verses: 23, status: 'soon' },
+    { id: 8,  title: 'The Low and the Noble',             verses: 23, status: 'live' },
     { id: 9,  title: 'Virtue, Conduct, and Character',    verses: 14, status: 'soon' },
     { id: 10, title: 'Worth, Poverty, and Giving',        verses: 20, status: 'soon' },
     { id: 11, title: 'The Marks of a Good Person',        verses: 18, status: 'soon' },
