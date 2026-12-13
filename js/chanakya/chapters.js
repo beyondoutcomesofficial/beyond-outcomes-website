@@ -19,6 +19,6 @@ window.CHANAKYA_CHAPTERS = {
     { id: 12, title: 'Home, Heart, and Happiness',        verses: 23, status: 'live' },
     { id: 13, title: 'Impermanence and the Moment',       verses: 21, status: 'live' },
     { id: 14, title: 'Action and Its Consequences',       verses: 19, status: 'live' },
-    { id: 15, title: 'The Wise and the World',            verses: 19, status: 'soon' }
+    { id: 15, title: 'The Wise and the World',            verses: 19, status: 'live' }
   ]
 };
